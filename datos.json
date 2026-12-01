@@ -1,0 +1,36 @@
+{
+    "compania": 2025,
+    "secuencial": 49,
+    "proceso": 1,
+    "ordenes": [
+       
+        {
+            "escenario": "EST",
+            "tiporden": 5,
+            "orden": "P00000027",
+            "artorden1": "GP0",
+            "artorden2": "",
+            "artorden3": "CA122024401801FBLA",
+            "cantidad": 5,
+            "metodo": 10,
+            "fecha-necesidad": "23-11-2026 12:00:00",
+            "fecha-inicio": "23-11-2026 12:00:00",
+            "fecha-finalizacion": "23-11-2026 12:00:00",
+            "partner": "CEX000007"
+        },
+        {
+            "escenario": "EST",
+            "tiporden": 5,
+            "orden": "P00000028",
+            "artorden1": "GP0",
+            "artorden2": "",
+            "artorden3": "CA122024401801FBLA",
+            "cantidad": 5,
+            "metodo": 10,
+            "fecha-necesidad": "23-11-2026 12:00:00",
+            "fecha-inicio": "23-11-2026 12:00:00",
+            "fecha-finalizacion": "23-11-2026 12:00:00",
+            "partner": "CEX000007"
+        }
+    ]
+}
