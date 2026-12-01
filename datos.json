@@ -1,7 +1,7 @@
 {
     "compania": 2025,
     "secuencial": 52,
-    "proceso": 1,
+    "proceso": 2,
     "ordenes": [
        
         {
@@ -21,7 +21,7 @@
         {
             "escenario": "EST",
             "tiporden": 5,
-            "orden": "P00000032",
+            "orden": "P00000034",
             "artorden1": "GP0",
             "artorden2": "",
             "artorden3": "CA122024401801FBLA",
